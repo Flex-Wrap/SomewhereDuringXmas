@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lau's World</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Lau's World">
+<meta property="og:description" content="Somewhere in the snow, there's a chest.">
+<meta name="theme-color" content="#232a52">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%235b3423' d='M0 1h8v6H0z'/%3E%3Cpath fill='%23c98a4b' d='M1 2h6v1H1zM1 4h6v2H1z'/%3E%3Cpath fill='%23ffd166' d='M3 3h2v2H3z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world" aria-label="A snowy pixel world"></canvas>
+
+<div id="hud" hidden>
+  <div id="bag" aria-label="Things you carry"></div>
+</div>
+<button id="sound" type="button" aria-label="Turn sound off"></button>
+<div id="toast" role="status"></div>
+<button id="act" type="button" hidden></button>
+<div id="bubble" hidden></div>
+<div id="stick" hidden><i></i></div>
+
+<main id="title">
+  <h1></h1>
+  <p id="sub"></p>
+  <button id="start" type="button"></button>
+  <button id="restart" type="button" hidden></button>
+  <p id="help"></p>
+</main>
+
+<div id="talk" hidden>
+  <canvas id="bust" width="96" height="100" hidden></canvas>
+  <div id="card" hidden>
+    <h2></h2>
+    <a id="join" target="_blank" rel="noopener noreferrer"></a>
+    <button id="back" type="button"></button>
+  </div>
+  <div id="box">
+    <b id="who"></b>
+    <p id="line"></p>
+    <button id="more" type="button" tabindex="-1"></button>
+    <div id="choices"></div>
+  </div>
+</div>
+
+<script src="content.js"></script>
+<script src="art.js"></script>
+<script src="map.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
