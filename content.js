@@ -65,7 +65,9 @@ window.CONTENT = {
   },
   houses: {
     sister: ["It's your house. The door is locked, because the adventure is out here."],
-    brother: ["There's a note on the door:", "\"Not home. Definitely not hiding in a chest. {brother}\""],
+    brother: ["There's a game running on the computer.",
+              "But the chair is empty.",
+              "He's probably stuck on the toilet, like always."],
     other: ["Nobody answers. It smells like cinnamon in there."]
   },
   tree: ["A very big tree. Somebody spent a whole day on those lights."],
