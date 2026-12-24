@@ -126,12 +126,12 @@ window.CONTENT = {
   // The snowman on the hill gives a hint about what to do next (placeholders).
   snowman: {
     name: "Snowman",
-    start: ["That chest up there is locked. It also sneezed this morning.", "The dog on the lake finds all sorts of things down there."],
+    start: ["That chest up there is locked. I've tried. I don't have hands.", "The dog on the lake finds all sorts of things down there."],
     findTurtle: ["A cold dog, you say? There's a turtle in the forest who's good with yarn."],
     visitDog: ["The turtle told you the joke too? Go tell the dog. He needs a laugh."],
     turtleReady: ["I saw the turtle in the forest with a ball of yarn. Something's going on in there."],
     hasBeanie: ["Nice beanie! I know a dog who would love that."],
-    hasKey: ["Oh, you've got the key!", "Be gentle. It's not been a good hair day in there."]
+    hasKey: ["Oh, you've got the key!", "Be gentle. It's a very old chest."]
   },
 
   // ---------- JOKE CHESTS ----------
@@ -140,7 +140,7 @@ window.CONTENT = {
   emptyChest: ["Empty. You already took the good part."],
 
   // ---------- THE LAST CHEST ----------
-  lastChestLocked: ["It's locked.", "...Did it just sneeze?"],
+  lastChestLocked: ["It's locked.", "...Did it just move?"],
   lastChestKey: ["The key fits!", "The chest is starting to shake..."],
 
   // ---------- THE CONVERSATION WITH AARON ----------
